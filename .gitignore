@@ -1,0 +1,8 @@
+config.json
+pending.json
+ai_summaries.json
+linuxdo_push.log
+history/
+__pycache__/
+*.pyc
+.tmp*
