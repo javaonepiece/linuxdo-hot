@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-25 14:03:49",
+ "updated": "2026-12-25 15:04:35",
  "items": [
+  {
+   "id": "20261225-150435",
+   "date": "20261225",
+   "time": "15:04",
+   "count": 13,
+   "top": [
+    "佬友分享让 AI 编程少走弯路的提示词：先读后改、最小改动、自我审查",
+    "开发者用 Rust 为 Windows 11 写出桌面美化工具 DeskGlaze：Dock、顶栏、灵动岛",
+    "LINUX DO 每周五固定抽 Premium 名额：回复即参与，自动扣 24 点社区积分"
+   ],
+   "url": "https://javaonepiece.github.io/linuxdo-hot/history/20261225-150435.html"
+  },
   {
    "id": "20261225-140349",
    "date": "20261225",
